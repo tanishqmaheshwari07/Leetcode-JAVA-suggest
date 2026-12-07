@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Java Suggestions",
+  "version": "1.0",
+  "description": "Adds VS Code style Java autocomplete (Integer.MAX_VALUE, Math.max, List.add...) to the LeetCode editor.",
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*", "https://leetcode.cn/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}

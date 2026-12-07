@@ -73,7 +73,4 @@ Open DevTools (`F12`) and check the Console for `[LC Java Suggest]` messages:
 
 Pull requests are welcome, especially for new classes, methods and snippets.
 
-## License
 
-MIT, see [LICENSE](LICENSE).
-#

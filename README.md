@@ -26,7 +26,7 @@ LeetCode's editor gives almost no Java suggestions. This extension plugs into th
 
 1. Clone or download this repository.
    ```bash
-   git clone https://github.com/<your-username>/leetcode-java-suggest.git
+   git clone https://github.com/tanishqmaheshwari07/leetcode-java-suggest.git
    ```
 2. Open `chrome://extensions` (or `edge://extensions`).
 3. Turn on **Developer mode**.
